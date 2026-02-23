@@ -1,0 +1,34 @@
+{
+    "Software\\Microsoft\\Windows\\CurrentVersion\\Run": {
+        "SecurityHealth": "%windir%\\system32\\SecurityHealthSystray.exe"
+    },
+    "Software\\Microsoft\\Windows\\CurrentVersion\\RunOnce": {
+        "msedge_cleanup_{F3017226-FE2A-4295-8BDF-00C3A9A7E4C5}": "\"C:\\Program Files (x86)\\Microsoft\\EdgeWebView\\Application\\145.0.3800.70\\Installer\\setup.exe\" --msedgewebview --delete-old-versions --system-level --verbose-logging --on-logon"
+    },
+    "Software\\Policies\\Microsoft\\Windows Defender": {},
+    "Software\\Microsoft\\Windows\\CurrentVersion\\Policies\\System": {
+        "ConsentPromptBehaviorAdmin": 5,
+        "ConsentPromptBehaviorEnhancedAdmin": 1,
+        "ConsentPromptBehaviorUser": 3,
+        "DSCAutomationHostEnabled": 2,
+        "EnableCursorSuppression": 1,
+        "EnableFullTrustStartupTasks": 2,
+        "EnableInstallerDetection": 1,
+        "EnableLUA": 1,
+        "EnableSecureUIAPaths": 1,
+        "EnableUIADesktopToggle": 0,
+        "EnableUwpStartupTasks": 2,
+        "EnableVirtualization": 1,
+        "PromptOnSecureDesktop": 1,
+        "SupportFullTrustStartupTasks": 1,
+        "SupportUwpStartupTasks": 1,
+        "TypeOfAdminApprovalMode": 1,
+        "ValidateAdminCodeSignatures": 0,
+        "dontdisplaylastusername": 0,
+        "legalnoticecaption": "",
+        "legalnoticetext": "",
+        "scforceoption": 0,
+        "shutdownwithoutlogon": 1,
+        "undockwithoutlogon": 1
+    }
+}
